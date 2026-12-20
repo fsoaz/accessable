@@ -4,6 +4,14 @@
 
 AccessAble audits and repairs a bundled event registration page, then verifies the approved patch in Chromium. The React dashboard lives in `src/ui/`, the Node API, patcher, and verification harness in `src/server/`, and shared types in `src/contracts.ts`. The demo HTML, CSS, and JavaScript live in `fixture/`. The optional eve agent lives in `agent/`. Tests live in `test/`, and product, API, and verification notes are under `docs/`.
 
+## Engineering Squad
+
+Use Engineering Squad v1.0.0 at commit `34661fc260c660f2c576df95f9426c0deb985d257aeca0f252043e2bc3240f95` from its separate private checkout. Read the framework's `AGENTS.md`, the relevant `SKILL.md` files, and their required references at that revision. Follow AccessAble's project conventions and test commands below. [Pinned framework checkout](https://github.com/fsoaz/engineering-squad/tree/34661fc260c660f2c576df95f9426c0deb985d257aeca0f252043e2bc3240f95)
+
+- Use **Fast** for routine, reversible changes. Keep one compact record of authorization, base revision, allowed paths, acceptance criteria, and check results. Use the existing execution log when a durable record is needed. [Work log](docs/execution/work_log.md)
+- Use **Standard** for work that needs a specification and formal review. Pin the specification and base revisions, use a protocol v2 handoff and execution report, and validate the pair with the pinned framework's validator.
+- Use **Critical** for material access or permission changes, sensitive data, destructive migrations, or irreversible actions. Apply the Standard workflow with explicit planning approval, independent security review, and separate human delivery approval.
+
 ## Build, Test, and Development
 
 Use Node.js 24 or newer and npm.
